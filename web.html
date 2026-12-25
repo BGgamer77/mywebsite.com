@@ -8,11 +8,10 @@
 
 <body>
     <header class="navbar">
-        <a herf="web.html" class="logo">
-            Ritik Bhandari
-
-            <span>✦</span></a>       
-
+       <a href="web.html" class="logo">
+    <img src="images/profile.jpg" alt="Ritik's profile" class="nav-profile">
+    <span>Ritik Bhandari</span>
+</a>
 <nav class="nav-links">
     <a href="web.html" class="active">Home</a>
           <a href="about.html">About</a>
@@ -26,9 +25,18 @@
 <a href="#contact"class="connect-button">
     Let's connect ↗</a>
 
-    <input type="checkbox" id="theme-toggle">
-    <label for="theme-toggle" class="theme-button">☀ / 🌙</label>
-    </dif>
+<div class="theme-switch">
+    <span>Dark</span>
+
+    <label class="switch">
+        <input type="checkbox" id="theme-toggle">
+        <span class="slider"></span>
+    </label>
+
+    <span>Light</span>
+</div>
+ 
+</dif>
     </header>
 
     <div class="home" id="home">
@@ -69,7 +77,7 @@
         </div>
 
         <div class="hobby-card">
-            <div class="hobby-icon">✎</div>
+            <div class="hobby-icon">&#9999;</div>
             <h3>Sketching</h3>
             <p>Enjoying art, drawing little ideas and bringing imagination to paper.</p>
             <a href="#sketching" class="hobby-button">View sketches →</a>
